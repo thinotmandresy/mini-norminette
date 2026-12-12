@@ -1,5 +1,7 @@
 # python-piscine
 
+![flake8](https://github.com/thinotmandresy/python-piscine/actions/workflows/flake8.yml/badge.svg)
+
 ## Installation
 
 pre-request: [uv](https://docs.astral.sh/uv/)
