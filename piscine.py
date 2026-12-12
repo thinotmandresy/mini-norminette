@@ -1,4 +1,4 @@
-def main():  
+def main():
     print("PYTHON PISCINE\n")
     print("Usage:")
     print("./piscine status")
